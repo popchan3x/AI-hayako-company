@@ -8,3 +8,6 @@ dist/
 logs/site-startup.jsonl
 data/learning/backups/
 scripts/StartSiteSilent.exe
+data/learning/.writer.lock/
+data/learning/partitions/**/*.tmp
+logs/daily-learning.lock/

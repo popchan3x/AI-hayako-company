@@ -1,4 +1,4 @@
-import { appendFile, mkdir, readFile, rename, rm, writeFile } from "node:fs/promises";
+import { mkdir, readFile, rename, rm, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { analyzeSymbol, listAssets } from "./analyzer.js";
@@ -6,6 +6,7 @@ import { getCandles } from "./dataProvider.js";
 import { normalizeTimeframe } from "./dataProvider.js";
 import { round } from "./indicators.js";
 import { profitLeaders } from "./performanceMemory.js";
+import { appendLearningRows, readLearningRows, replaceLearningRows, withLearningStoreLock } from "./learningStore.js";
 
 const rootDir = fileURLToPath(new URL("..", import.meta.url));
 const defaultLearningDir = join(rootDir, "data", "learning");
@@ -18,24 +19,6 @@ function isoDateJst(date = new Date()) {
     month: "2-digit",
     day: "2-digit"
   }).format(date);
-}
-
-async function readJsonl(path) {
-  try {
-    const text = await readFile(path, "utf8");
-    return text.trim()
-      ? text.trim().split(/\r?\n/).map((line) => JSON.parse(line))
-      : [];
-  } catch (error) {
-    if (error.code === "ENOENT") return [];
-    throw error;
-  }
-}
-
-async function appendJsonl(path, rows) {
-  if (rows.length === 0) return;
-  await mkdir(dirname(path), { recursive: true });
-  await appendFile(path, `${rows.map((row) => JSON.stringify(row)).join("\n")}\n`, "utf8");
 }
 
 async function writeTextAtomically(path, content, { json = false } = {}) {
@@ -58,11 +41,6 @@ async function writeTextAtomically(path, content, { json = false } = {}) {
   } finally {
     await rm(temporaryPath, { force: true }).catch(() => {});
   }
-}
-
-async function writeJsonlAtomically(path, rows) {
-  const content = rows.length ? `${rows.map((row) => JSON.stringify(row)).join("\n")}\n` : "";
-  await writeTextAtomically(path, content);
 }
 
 function signalKey(record) {
@@ -361,6 +339,11 @@ function summaryMarkdown(summary) {
 }
 
 export async function runDailyLearning(options = {}) {
+  const learningDir = options.learningDir || defaultLearningDir;
+  return withLearningStoreLock(learningDir, () => runDailyLearningUnlocked(options));
+}
+
+async function runDailyLearningUnlocked(options = {}) {
   const provider = options.provider || "demo";
   const intervals = (options.intervals?.length ? options.intervals : ["1d"]).map(normalizeTimeframe);
   const stage = options.stage || "all";
@@ -370,17 +353,15 @@ export async function runDailyLearning(options = {}) {
   const learningDir = options.learningDir || defaultLearningDir;
   const date = options.date || isoDateJst();
   const paths = {
-    signalsPath: join(learningDir, "signals.jsonl"),
-    outcomesPath: join(learningDir, "outcomes.jsonl"),
     summaryPath: join(learningDir, "learning-summary.json"),
     summaryMdPath: join(learningDir, "learning-summary.md")
   };
 
   await mkdir(learningDir, { recursive: true });
-  const rawSignals = await readJsonl(paths.signalsPath);
+  const rawSignals = await readLearningRows(learningDir, "signals");
   const existingSignals = uniqueByKey(rawSignals, signalKey);
   if (existingSignals.length !== rawSignals.length) {
-    await writeJsonlAtomically(paths.signalsPath, existingSignals);
+    await replaceLearningRows(learningDir, "signals", existingSignals);
   }
   const existingKeys = new Set(existingSignals.map(signalKey));
   const created = [];
@@ -400,21 +381,21 @@ export async function runDailyLearning(options = {}) {
       }
     }
 
-    await appendJsonl(paths.signalsPath, created);
+    await appendLearningRows(learningDir, "signals", created);
   }
 
   const allSignals = [...existingSignals, ...created];
-  const rawOutcomes = await readJsonl(paths.outcomesPath);
+  const rawOutcomes = await readLearningRows(learningDir, "outcomes");
   const existingOutcomes = uniqueByKey(rawOutcomes, outcomeRecordKey);
   if (existingOutcomes.length !== rawOutcomes.length) {
-    await writeJsonlAtomically(paths.outcomesPath, existingOutcomes);
+    await replaceLearningRows(learningDir, "outcomes", existingOutcomes);
   }
 
   if (stage === "signals") {
     return writeLearningSummary(paths, allSignals, existingOutcomes, created, [], provider, intervals);
   }
 
-  const existingOutcomeKeys = new Set(existingOutcomes.map((outcome) => outcome.id));
+  const existingOutcomeKeys = new Set(existingOutcomes.map(outcomeRecordKey));
   const evaluated = [];
   const candlesBySymbol = new Map();
   const intervalSet = new Set(intervals);
@@ -437,7 +418,7 @@ export async function runDailyLearning(options = {}) {
         existingOutcomeKeys.add(outcome.id);
       }
     }
-    await appendJsonl(paths.outcomesPath, currentEvaluated);
+    await appendLearningRows(learningDir, "outcomes", currentEvaluated);
     evaluated.push(...currentEvaluated);
   }
 
@@ -478,14 +459,17 @@ export async function readLearningSummary(options = {}) {
 
 export async function rebuildLearningSummary(options = {}) {
   const learningDir = options.learningDir || defaultLearningDir;
+  return withLearningStoreLock(learningDir, () => rebuildLearningSummaryUnlocked(options));
+}
+
+async function rebuildLearningSummaryUnlocked(options = {}) {
+  const learningDir = options.learningDir || defaultLearningDir;
   const paths = {
-    signalsPath: join(learningDir, "signals.jsonl"),
-    outcomesPath: join(learningDir, "outcomes.jsonl"),
     summaryPath: join(learningDir, "learning-summary.json"),
     summaryMdPath: join(learningDir, "learning-summary.md")
   };
-  const signals = uniqueByKey(await readJsonl(paths.signalsPath), signalKey);
-  const outcomes = uniqueByKey(await readJsonl(paths.outcomesPath), outcomeRecordKey);
+  const signals = uniqueByKey(await readLearningRows(learningDir, "signals"), signalKey);
+  const outcomes = uniqueByKey(await readLearningRows(learningDir, "outcomes"), outcomeRecordKey);
   const intervals = (options.intervals?.length ? options.intervals : ["1m", "5m", "15m", "1h", "4h", "1d"])
     .map(normalizeTimeframe);
   return writeLearningSummary(

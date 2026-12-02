@@ -1,0 +1,30 @@
+{
+  "migrated": true,
+  "manifest": {
+    "version": 1,
+    "directory": "partitions/v1-801c16b2-4beb-4995-9203-ef1270164da6",
+    "maxFileBytes": 8388608,
+    "verifiedAt": "2026-12-02T12:26:57.678Z",
+    "snapshot": {
+      "signals": {
+        "rows": 47463,
+        "sha256": "cdecb28f7bae9d427dd6b88eeb57bddccaef462878847bf8b25d853129c9df54"
+      },
+      "outcomes": {
+        "rows": 140727,
+        "sha256": "969e4dafcbe4ea4a14da8def40aedeb57b3d8afd0019d4287b40eb3998d0b23b"
+      }
+    }
+  },
+  "archived": {
+    "directory": "data/learning/backups/legacy-1796214417682",
+    "names": [
+      "signals",
+      "outcomes"
+    ]
+  },
+  "current": {
+    "signals": 47463,
+    "outcomes": 140727
+  }
+}

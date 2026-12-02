@@ -1,15 +1,15 @@
 import { readFile, readdir } from "node:fs/promises";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { readLearningRows, readLearningStoreManifest } from "./learningStore.js";
 
 const rootDir = fileURLToPath(new URL("..", import.meta.url));
 const learningDir = join(rootDir, "data", "learning");
 const reportsDir = join(rootDir, "reports");
 const reportPattern = /^(?:site-)?market-ai-daily-learning-(\d{4}-\d{2}-\d{2})(?:-\d{4})?\.md$/;
 
-async function readJsonlStats(name) {
-  const text = await readFile(join(learningDir, name), "utf8");
-  const rows = text.trim().split(/\r?\n/).filter(Boolean).map((line) => JSON.parse(line));
+async function readJsonlStats(kind) {
+  const rows = await readLearningRows(learningDir, kind);
   const unique = new Set(rows.map((row) => row.id).filter(Boolean)).size;
   return { rows: rows.length, unique, duplicates: rows.length - unique };
 }
@@ -24,11 +24,12 @@ async function readManifest() {
 }
 
 export async function readLearningArchive() {
-  const [manifest, signals, outcomes, names] = await Promise.all([
+  const [manifest, signals, outcomes, names, storage] = await Promise.all([
     readManifest(),
-    readJsonlStats("signals.jsonl"),
-    readJsonlStats("outcomes.jsonl"),
-    readdir(reportsDir)
+    readJsonlStats("signals"),
+    readJsonlStats("outcomes"),
+    readdir(reportsDir),
+    readLearningStoreManifest(learningDir)
   ]);
   const reports = names
     .map((name) => ({ name, match: name.match(reportPattern) }))
@@ -40,9 +41,10 @@ export async function readLearningArchive() {
     integrated: Boolean(manifest),
     importedAt: manifest?.importedAt || null,
     source: manifest?.source || null,
-    dataPolicy: manifest?.dataPolicy || null,
+    dataPolicy: storage ? "日付別の正式な累積学習データを読み込み、旧形式はローカルの退避先に保管しています。" : manifest?.dataPolicy || null,
     signals,
     outcomes,
+    storage: storage ? { version: storage.version, directory: storage.directory, maxFileBytes: storage.maxFileBytes } : { version: 0 },
     reports: {
       count: reports.length,
       firstDate: reports.at(-1)?.date || null,

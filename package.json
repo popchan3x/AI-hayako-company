@@ -14,6 +14,7 @@
     "learn:daily:demo": "node scripts/daily-learn.js --provider=demo \"--intervals=1m,5m,15m,1h,4h,1d\"",
     "learn:import-codex": "node scripts/import-codex-learning.js",
     "learn:consolidate": "node scripts/consolidate-learning-data.js",
+    "learn:migrate": "node scripts/migrate-learning-store.js",
     "audit:universe": "node scripts/audit-universe.js --concurrency=8 --provider=free-composite"
   },
   "engines": {

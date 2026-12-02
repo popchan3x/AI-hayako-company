@@ -1,154 +1,159 @@
 {
-  "generatedAt": "2026-10-29T03:38:11.543Z",
+  "generatedAt": "2026-12-02T12:31:55.804Z",
   "provider": "free-composite",
   "intervals": [
+    "1m",
+    "5m",
+    "15m",
+    "1h",
+    "4h",
     "1d"
   ],
-  "runScope": "1dのみ",
+  "runScope": "2026-12-02 サイト自動実行の全時間足合算",
   "totals": {
-    "signals": 36552,
-    "uniqueSignals": 36552,
+    "signals": 47463,
+    "uniqueSignals": 47463,
     "duplicateSignals": 0,
-    "newSignals": 0,
-    "outcomes": 108300,
-    "uniqueOutcomes": 108300,
+    "newSignals": 539,
+    "outcomes": 140727,
+    "uniqueOutcomes": 140727,
     "duplicateOutcomes": 0,
-    "newOutcomes": 0,
-    "expectedOutcomes": 109656,
-    "pendingOutcomes": 1356
+    "newOutcomes": 1282,
+    "expectedOutcomes": 142389,
+    "pendingOutcomes": 1662
   },
   "byModel": [
     {
       "name": "Range Reversion",
-      "count": 34115,
-      "wins": 30733,
+      "count": 43912,
+      "wins": 40530,
       "netReturn": -1411.1366,
-      "winRate": 90.1,
-      "averageNetReturn": -0.0414
+      "winRate": 92.3,
+      "averageNetReturn": -0.0321
     },
     {
       "name": "Volatility Squeeze",
-      "count": 24877,
-      "wins": 21705,
+      "count": 32609,
+      "wins": 29437,
       "netReturn": -2280.6389,
-      "winRate": 87.2,
-      "averageNetReturn": -0.0917
+      "winRate": 90.3,
+      "averageNetReturn": -0.0699
     },
     {
       "name": "Time Series Momentum",
-      "count": 24144,
-      "wins": 21258,
+      "count": 31031,
+      "wins": 28145,
       "netReturn": -531.4654,
-      "winRate": 88,
-      "averageNetReturn": -0.022
+      "winRate": 90.7,
+      "averageNetReturn": -0.0171
     },
     {
       "name": "Indicator Composite",
-      "count": 19306,
-      "wins": 16736,
+      "count": 25318,
+      "wins": 22748,
       "netReturn": -1049.1562,
-      "winRate": 86.7,
-      "averageNetReturn": -0.0543
+      "winRate": 89.8,
+      "averageNetReturn": -0.0414
     },
     {
       "name": "Trend Breakout",
-      "count": 5858,
-      "wins": 4370,
+      "count": 7857,
+      "wins": 6369,
       "netReturn": -1538.921,
-      "winRate": 74.6,
-      "averageNetReturn": -0.2627
+      "winRate": 81.1,
+      "averageNetReturn": -0.1959
     }
   ],
   "byRegime": [
     {
       "name": "レンジ",
-      "count": 42428,
-      "wins": 39000,
+      "count": 54011,
+      "wins": 50583,
       "netReturn": -137.2785,
-      "winRate": 91.9,
-      "averageNetReturn": -0.0032
+      "winRate": 93.7,
+      "averageNetReturn": -0.0025
     },
     {
       "name": "中立",
-      "count": 24635,
-      "wins": 21987,
+      "count": 31267,
+      "wins": 28619,
       "netReturn": -606.6917,
-      "winRate": 89.3,
-      "averageNetReturn": -0.0246
+      "winRate": 91.5,
+      "averageNetReturn": -0.0194
     },
     {
       "name": "荒い値動き",
-      "count": 17907,
-      "wins": 15163,
+      "count": 24645,
+      "wins": 21901,
       "netReturn": -4024.5339,
-      "winRate": 84.7,
-      "averageNetReturn": -0.2247
+      "winRate": 88.9,
+      "averageNetReturn": -0.1633
     },
     {
       "name": "下降トレンド",
-      "count": 12035,
-      "wins": 9740,
+      "count": 16414,
+      "wins": 14119,
       "netReturn": -1379.9571,
-      "winRate": 80.9,
-      "averageNetReturn": -0.1147
+      "winRate": 86,
+      "averageNetReturn": -0.0841
     },
     {
       "name": "上昇トレンド",
-      "count": 11295,
-      "wins": 8912,
+      "count": 14390,
+      "wins": 12007,
       "netReturn": -662.8569,
-      "winRate": 78.9,
-      "averageNetReturn": -0.0587
+      "winRate": 83.4,
+      "averageNetReturn": -0.0461
     }
   ],
   "byTimeframe": [
     {
       "name": "1h",
-      "count": 18394,
-      "wins": 16133,
+      "count": 23805,
+      "wins": 21544,
       "netReturn": -1209.5233,
-      "winRate": 87.7,
-      "averageNetReturn": -0.0658
+      "winRate": 90.5,
+      "averageNetReturn": -0.0508
     },
     {
       "name": "5m",
-      "count": 18267,
-      "wins": 15957,
+      "count": 23696,
+      "wins": 21386,
       "netReturn": -494.9599,
-      "winRate": 87.4,
-      "averageNetReturn": -0.0271
+      "winRate": 90.3,
+      "averageNetReturn": -0.0209
     },
     {
       "name": "1m",
-      "count": 18263,
-      "wins": 16627,
+      "count": 23681,
+      "wins": 22045,
       "netReturn": -241.1409,
-      "winRate": 91,
-      "averageNetReturn": -0.0132
-    },
-    {
-      "name": "4h",
-      "count": 18007,
-      "wins": 15348,
-      "netReturn": -3428.2889,
-      "winRate": 85.2,
-      "averageNetReturn": -0.1904
+      "winRate": 93.1,
+      "averageNetReturn": -0.0102
     },
     {
       "name": "15m",
-      "count": 17992,
-      "wins": 16003,
+      "count": 23412,
+      "wins": 21423,
       "netReturn": -360.0813,
-      "winRate": 88.9,
-      "averageNetReturn": -0.02
+      "winRate": 91.5,
+      "averageNetReturn": -0.0154
+    },
+    {
+      "name": "4h",
+      "count": 23342,
+      "wins": 20683,
+      "netReturn": -3428.2889,
+      "winRate": 88.6,
+      "averageNetReturn": -0.1469
     },
     {
       "name": "1d",
-      "count": 16876,
-      "wins": 14587,
+      "count": 22290,
+      "wins": 20001,
       "netReturn": -602.6514,
-      "winRate": 86.4,
-      "averageNetReturn": -0.0357
+      "winRate": 89.7,
+      "averageNetReturn": -0.027
     },
     {
       "name": "unknown",
@@ -161,790 +166,790 @@
   ],
   "bySymbol": [
     {
-      "name": "VTI",
-      "count": 1209,
-      "wins": 1106,
-      "netReturn": -16.2117,
-      "winRate": 91.5,
-      "averageNetReturn": -0.0134
-    },
-    {
-      "name": "SPY",
-      "count": 1209,
-      "wins": 1096,
-      "netReturn": -29.2145,
-      "winRate": 90.7,
-      "averageNetReturn": -0.0242
-    },
-    {
-      "name": "DIA",
-      "count": 1209,
-      "wins": 1092,
-      "netReturn": -59.023,
-      "winRate": 90.3,
-      "averageNetReturn": -0.0488
-    },
-    {
-      "name": "JPM",
-      "count": 1209,
-      "wins": 1077,
-      "netReturn": 0.6515,
-      "winRate": 89.1,
-      "averageNetReturn": 0.0005
-    },
-    {
-      "name": "AMZN",
-      "count": 1209,
-      "wins": 1065,
-      "netReturn": -81.4784,
-      "winRate": 88.1,
-      "averageNetReturn": -0.0674
-    },
-    {
-      "name": "8058JP",
-      "count": 1209,
-      "wins": 1057,
-      "netReturn": -64.3076,
-      "winRate": 87.4,
-      "averageNetReturn": -0.0532
-    },
-    {
-      "name": "4063JP",
-      "count": 1209,
-      "wins": 1056,
-      "netReturn": -152.3189,
-      "winRate": 87.3,
-      "averageNetReturn": -0.126
-    },
-    {
-      "name": "8031JP",
-      "count": 1209,
-      "wins": 1049,
-      "netReturn": -59.458,
-      "winRate": 86.8,
-      "averageNetReturn": -0.0492
-    },
-    {
-      "name": "RSP",
-      "count": 1209,
-      "wins": 1026,
-      "netReturn": -98.8176,
-      "winRate": 84.9,
-      "averageNetReturn": -0.0817
-    },
-    {
-      "name": "6861JP",
-      "count": 1209,
-      "wins": 1020,
-      "netReturn": -145.8098,
-      "winRate": 84.4,
-      "averageNetReturn": -0.1206
-    },
-    {
-      "name": "BAC",
-      "count": 1208,
-      "wins": 1084,
-      "netReturn": -1.4571,
-      "winRate": 89.7,
-      "averageNetReturn": -0.0012
-    },
-    {
-      "name": "7203JP",
-      "count": 1208,
-      "wins": 1057,
-      "netReturn": 26.9929,
-      "winRate": 87.5,
-      "averageNetReturn": 0.0223
-    },
-    {
-      "name": "1306JP",
-      "count": 1207,
-      "wins": 1061,
-      "netReturn": -7.5031,
-      "winRate": 87.9,
-      "averageNetReturn": -0.0062
-    },
-    {
-      "name": "EWJ",
-      "count": 1206,
-      "wins": 1130,
-      "netReturn": 19.35,
-      "winRate": 93.7,
-      "averageNetReturn": 0.016
-    },
-    {
-      "name": "COST",
-      "count": 1206,
-      "wins": 1123,
-      "netReturn": -10.4229,
-      "winRate": 93.1,
-      "averageNetReturn": -0.0086
-    },
-    {
-      "name": "UNH",
-      "count": 1206,
-      "wins": 1061,
-      "netReturn": 15.2373,
-      "winRate": 88,
-      "averageNetReturn": 0.0126
-    },
-    {
-      "name": "9983JP",
-      "count": 1206,
-      "wins": 986,
-      "netReturn": -317.9134,
-      "winRate": 81.8,
-      "averageNetReturn": -0.2636
-    },
-    {
-      "name": "1321JP",
-      "count": 1205,
-      "wins": 1043,
-      "netReturn": -157.5711,
-      "winRate": 86.6,
-      "averageNetReturn": -0.1308
-    },
-    {
-      "name": "DXJ",
-      "count": 1204,
-      "wins": 1091,
-      "netReturn": -95.2947,
-      "winRate": 90.6,
-      "averageNetReturn": -0.0791
-    },
-    {
-      "name": "QQQ",
-      "count": 1204,
-      "wins": 1083,
-      "netReturn": -71.5971,
-      "winRate": 90,
-      "averageNetReturn": -0.0595
-    },
-    {
-      "name": "IWM",
-      "count": 1204,
-      "wins": 1063,
-      "netReturn": -36.8574,
-      "winRate": 88.3,
-      "averageNetReturn": -0.0306
-    },
-    {
-      "name": "9432JP",
-      "count": 1204,
-      "wins": 1023,
-      "netReturn": 31.6267,
-      "winRate": 85,
-      "averageNetReturn": 0.0263
-    },
-    {
-      "name": "TSM",
-      "count": 1203,
-      "wins": 1086,
-      "netReturn": 26.7942,
-      "winRate": 90.3,
-      "averageNetReturn": 0.0223
-    },
-    {
-      "name": "GLD",
-      "count": 1203,
-      "wins": 1052,
-      "netReturn": 158.1798,
-      "winRate": 87.4,
-      "averageNetReturn": 0.1315
-    },
-    {
-      "name": "NVDA",
-      "count": 1203,
-      "wins": 1026,
-      "netReturn": -213.3476,
-      "winRate": 85.3,
-      "averageNetReturn": -0.1773
-    },
-    {
-      "name": "7974JP",
-      "count": 1203,
-      "wins": 1007,
-      "netReturn": -200.3161,
-      "winRate": 83.7,
-      "averageNetReturn": -0.1665
-    },
-    {
-      "name": "GOOGL",
-      "count": 1202,
-      "wins": 1082,
-      "netReturn": -5.0252,
-      "winRate": 90,
-      "averageNetReturn": -0.0042
-    },
-    {
-      "name": "ASML",
-      "count": 1202,
-      "wins": 1034,
-      "netReturn": -98.0383,
-      "winRate": 86,
-      "averageNetReturn": -0.0816
-    },
-    {
-      "name": "XAUUSD",
-      "count": 1201,
-      "wins": 1054,
-      "netReturn": -55.0923,
-      "winRate": 87.8,
-      "averageNetReturn": -0.0459
-    },
-    {
-      "name": "NEM",
-      "count": 1200,
-      "wins": 1020,
-      "netReturn": -307.091,
-      "winRate": 85,
-      "averageNetReturn": -0.2559
-    },
-    {
-      "name": "6501JP",
-      "count": 1200,
-      "wins": 1012,
-      "netReturn": -181.6754,
-      "winRate": 84.3,
-      "averageNetReturn": -0.1514
-    },
-    {
-      "name": "6920JP",
-      "count": 1199,
-      "wins": 1058,
-      "netReturn": -356.815,
-      "winRate": 88.2,
-      "averageNetReturn": -0.2976
-    },
-    {
-      "name": "6146JP",
-      "count": 1199,
-      "wins": 1049,
-      "netReturn": -395.101,
-      "winRate": 87.5,
-      "averageNetReturn": -0.3295
-    },
-    {
-      "name": "SMH",
-      "count": 1199,
-      "wins": 1047,
-      "netReturn": -292.9471,
-      "winRate": 87.3,
-      "averageNetReturn": -0.2443
-    },
-    {
-      "name": "8316JP",
-      "count": 1198,
-      "wins": 1015,
-      "netReturn": 3.8274,
-      "winRate": 84.7,
-      "averageNetReturn": 0.0032
-    },
-    {
-      "name": "6758JP",
-      "count": 1198,
-      "wins": 980,
-      "netReturn": -418.3449,
-      "winRate": 81.8,
-      "averageNetReturn": -0.3492
-    },
-    {
-      "name": "8306JP",
-      "count": 1198,
-      "wins": 973,
-      "netReturn": -116.5673,
-      "winRate": 81.2,
-      "averageNetReturn": -0.0973
-    },
-    {
-      "name": "HYG",
-      "count": 1196,
-      "wins": 1080,
-      "netReturn": 17.9856,
-      "winRate": 90.3,
-      "averageNetReturn": 0.015
-    },
-    {
-      "name": "TSLA",
-      "count": 1196,
-      "wins": 1032,
-      "netReturn": -175.1266,
-      "winRate": 86.3,
-      "averageNetReturn": -0.1464
-    },
-    {
-      "name": "XPTUSD",
-      "count": 1196,
-      "wins": 1029,
-      "netReturn": 92.4689,
-      "winRate": 86,
-      "averageNetReturn": 0.0773
-    },
-    {
-      "name": "7011JP",
-      "count": 1195,
-      "wins": 1059,
-      "netReturn": 33.8971,
-      "winRate": 88.6,
-      "averageNetReturn": 0.0284
-    },
-    {
-      "name": "AVGO",
-      "count": 1195,
-      "wins": 1051,
-      "netReturn": -39.2058,
-      "winRate": 87.9,
-      "averageNetReturn": -0.0328
-    },
-    {
-      "name": "MSFT",
-      "count": 1195,
-      "wins": 1032,
-      "netReturn": 42.5093,
-      "winRate": 86.4,
-      "averageNetReturn": 0.0356
-    },
-    {
-      "name": "6857JP",
-      "count": 1194,
-      "wins": 1073,
-      "netReturn": 21.1635,
-      "winRate": 89.9,
-      "averageNetReturn": 0.0177
-    },
-    {
-      "name": "GDX",
-      "count": 1194,
-      "wins": 1015,
-      "netReturn": -218.4231,
-      "winRate": 85,
-      "averageNetReturn": -0.1829
-    },
-    {
-      "name": "SOXX",
-      "count": 1192,
-      "wins": 1067,
-      "netReturn": -312.2055,
-      "winRate": 89.5,
-      "averageNetReturn": -0.2619
-    },
-    {
-      "name": "PPLT",
-      "count": 1192,
-      "wins": 1029,
-      "netReturn": 63.5357,
-      "winRate": 86.3,
-      "averageNetReturn": 0.0533
-    },
-    {
-      "name": "WPM",
-      "count": 1192,
-      "wins": 1014,
-      "netReturn": -51.635,
-      "winRate": 85.1,
-      "averageNetReturn": -0.0433
-    },
-    {
-      "name": "AEM",
-      "count": 1192,
-      "wins": 1002,
-      "netReturn": -169.8834,
-      "winRate": 84.1,
-      "averageNetReturn": -0.1425
-    },
-    {
-      "name": "AMD",
-      "count": 1190,
-      "wins": 975,
-      "netReturn": -384.1289,
-      "winRate": 81.9,
-      "averageNetReturn": -0.3228
-    },
-    {
-      "name": "9984JP",
-      "count": 1188,
-      "wins": 1050,
-      "netReturn": -273.4632,
-      "winRate": 88.4,
-      "averageNetReturn": -0.2302
-    },
-    {
-      "name": "XAGUSD",
-      "count": 1187,
-      "wins": 1099,
-      "netReturn": 83.5735,
-      "winRate": 92.6,
-      "averageNetReturn": 0.0704
-    },
-    {
-      "name": "PLTR",
-      "count": 1187,
-      "wins": 1071,
-      "netReturn": -156.0626,
-      "winRate": 90.2,
-      "averageNetReturn": -0.1315
-    },
-    {
       "name": "TLT",
-      "count": 1187,
-      "wins": 1053,
+      "count": 1566,
+      "wins": 1432,
       "netReturn": -3.2624,
-      "winRate": 88.7,
-      "averageNetReturn": -0.0027
-    },
-    {
-      "name": "GOLD",
-      "count": 1187,
-      "wins": 1032,
-      "netReturn": -196.9977,
-      "winRate": 86.9,
-      "averageNetReturn": -0.166
+      "winRate": 91.4,
+      "averageNetReturn": -0.0021
     },
     {
       "name": "META",
-      "count": 1187,
-      "wins": 1008,
+      "count": 1566,
+      "wins": 1387,
       "netReturn": -103.3704,
-      "winRate": 84.9,
-      "averageNetReturn": -0.0871
-    },
-    {
-      "name": "LLY",
-      "count": 1185,
-      "wins": 1004,
-      "netReturn": -335.7427,
-      "winRate": 84.7,
-      "averageNetReturn": -0.2833
-    },
-    {
-      "name": "GDXJ",
-      "count": 1183,
-      "wins": 993,
-      "netReturn": -341.7296,
-      "winRate": 83.9,
-      "averageNetReturn": -0.2889
-    },
-    {
-      "name": "8035JP",
-      "count": 1183,
-      "wins": 974,
-      "netReturn": -319.1703,
-      "winRate": 82.3,
-      "averageNetReturn": -0.2698
-    },
-    {
-      "name": "VIXY",
-      "count": 1182,
-      "wins": 1036,
-      "netReturn": 366.9726,
-      "winRate": 87.6,
-      "averageNetReturn": 0.3105
-    },
-    {
-      "name": "AUDUSD",
-      "count": 1181,
-      "wins": 1027,
-      "netReturn": -66.6929,
-      "winRate": 87,
-      "averageNetReturn": -0.0565
-    },
-    {
-      "name": "CHFJPY",
-      "count": 1180,
-      "wins": 1069,
-      "netReturn": 37.5817,
-      "winRate": 90.6,
-      "averageNetReturn": 0.0318
-    },
-    {
-      "name": "GBPCHF",
-      "count": 1180,
-      "wins": 1062,
-      "netReturn": -25.2395,
-      "winRate": 90,
-      "averageNetReturn": -0.0214
-    },
-    {
-      "name": "AUDJPY",
-      "count": 1180,
-      "wins": 1058,
-      "netReturn": 29.9584,
-      "winRate": 89.7,
-      "averageNetReturn": 0.0254
-    },
-    {
-      "name": "GBPJPY",
-      "count": 1180,
-      "wins": 1049,
-      "netReturn": 3.9477,
-      "winRate": 88.9,
-      "averageNetReturn": 0.0033
-    },
-    {
-      "name": "GBPAUD",
-      "count": 1180,
-      "wins": 1046,
-      "netReturn": -27.3914,
       "winRate": 88.6,
-      "averageNetReturn": -0.0232
+      "averageNetReturn": -0.066
     },
     {
-      "name": "AUDCHF",
-      "count": 1180,
-      "wins": 1023,
-      "netReturn": 9.6654,
-      "winRate": 86.7,
-      "averageNetReturn": 0.0082
+      "name": "RSP",
+      "count": 1566,
+      "wins": 1383,
+      "netReturn": -98.8176,
+      "winRate": 88.3,
+      "averageNetReturn": -0.0631
     },
     {
-      "name": "AUDCAD",
-      "count": 1180,
-      "wins": 1016,
-      "netReturn": -22.2638,
-      "winRate": 86.1,
-      "averageNetReturn": -0.0189
+      "name": "6501JP",
+      "count": 1565,
+      "wins": 1377,
+      "netReturn": -181.6754,
+      "winRate": 88,
+      "averageNetReturn": -0.1161
     },
     {
-      "name": "ORCL",
-      "count": 1180,
-      "wins": 967,
-      "netReturn": -326.1373,
-      "winRate": 81.9,
-      "averageNetReturn": -0.2764
+      "name": "DIA",
+      "count": 1564,
+      "wins": 1447,
+      "netReturn": -59.023,
+      "winRate": 92.5,
+      "averageNetReturn": -0.0377
     },
     {
-      "name": "AAPL",
-      "count": 1179,
-      "wins": 1002,
-      "netReturn": -47.8749,
-      "winRate": 85,
-      "averageNetReturn": -0.0406
+      "name": "8031JP",
+      "count": 1564,
+      "wins": 1404,
+      "netReturn": -59.458,
+      "winRate": 89.8,
+      "averageNetReturn": -0.038
     },
     {
-      "name": "GBPUSD",
-      "count": 1178,
-      "wins": 1079,
-      "netReturn": -17.8053,
-      "winRate": 91.6,
-      "averageNetReturn": -0.0151
+      "name": "EWJ",
+      "count": 1563,
+      "wins": 1487,
+      "netReturn": 19.35,
+      "winRate": 95.1,
+      "averageNetReturn": 0.0124
     },
     {
-      "name": "GBPCAD",
-      "count": 1177,
-      "wins": 1077,
-      "netReturn": -5.9358,
-      "winRate": 91.5,
-      "averageNetReturn": -0.005
+      "name": "PLTR",
+      "count": 1563,
+      "wins": 1447,
+      "netReturn": -156.0626,
+      "winRate": 92.6,
+      "averageNetReturn": -0.0998
     },
     {
-      "name": "EURCHF",
-      "count": 1177,
-      "wins": 1066,
-      "netReturn": -3.2505,
-      "winRate": 90.6,
-      "averageNetReturn": -0.0028
+      "name": "IWM",
+      "count": 1563,
+      "wins": 1422,
+      "netReturn": -36.8574,
+      "winRate": 91,
+      "averageNetReturn": -0.0236
     },
     {
-      "name": "CADJPY",
-      "count": 1177,
-      "wins": 1059,
-      "netReturn": -16.8931,
-      "winRate": 90,
-      "averageNetReturn": -0.0144
+      "name": "1306JP",
+      "count": 1563,
+      "wins": 1417,
+      "netReturn": -7.5031,
+      "winRate": 90.7,
+      "averageNetReturn": -0.0048
     },
     {
-      "name": "USDJPY",
-      "count": 1177,
-      "wins": 1028,
-      "netReturn": -21.4748,
-      "winRate": 87.3,
-      "averageNetReturn": -0.0182
+      "name": "7203JP",
+      "count": 1563,
+      "wins": 1412,
+      "netReturn": 26.9929,
+      "winRate": 90.3,
+      "averageNetReturn": 0.0173
     },
     {
-      "name": "PAAS",
-      "count": 1177,
-      "wins": 1023,
-      "netReturn": -3.0759,
-      "winRate": 86.9,
-      "averageNetReturn": -0.0026
-    },
-    {
-      "name": "EURUSD",
-      "count": 1174,
-      "wins": 1077,
-      "netReturn": -28.2269,
-      "winRate": 91.7,
-      "averageNetReturn": -0.024
-    },
-    {
-      "name": "CADCHF",
-      "count": 1174,
-      "wins": 1048,
-      "netReturn": 0.9159,
-      "winRate": 89.3,
-      "averageNetReturn": 0.0008
-    },
-    {
-      "name": "USDCHF",
-      "count": 1172,
-      "wins": 1076,
-      "netReturn": -15.7294,
-      "winRate": 91.8,
-      "averageNetReturn": -0.0134
-    },
-    {
-      "name": "7267JP",
-      "count": 1172,
-      "wins": 1006,
-      "netReturn": -24.8245,
-      "winRate": 85.8,
-      "averageNetReturn": -0.0212
-    },
-    {
-      "name": "USDCAD",
-      "count": 1171,
-      "wins": 1107,
-      "netReturn": -14.912,
-      "winRate": 94.5,
-      "averageNetReturn": -0.0127
-    },
-    {
-      "name": "EURCAD",
-      "count": 1170,
-      "wins": 1044,
-      "netReturn": -2.1983,
-      "winRate": 89.2,
-      "averageNetReturn": -0.0019
-    },
-    {
-      "name": "XPDUSD",
-      "count": 1169,
-      "wins": 1013,
-      "netReturn": 96.9549,
-      "winRate": 86.7,
-      "averageNetReturn": 0.0829
-    },
-    {
-      "name": "EURJPY",
-      "count": 1166,
-      "wins": 1041,
-      "netReturn": 26.6702,
-      "winRate": 89.3,
-      "averageNetReturn": 0.0229
-    },
-    {
-      "name": "6098JP",
-      "count": 1166,
-      "wins": 917,
-      "netReturn": 220.7043,
-      "winRate": 78.6,
-      "averageNetReturn": 0.1893
-    },
-    {
-      "name": "SLV",
-      "count": 1165,
-      "wins": 1030,
-      "netReturn": 23.4745,
+      "name": "9432JP",
+      "count": 1563,
+      "wins": 1382,
+      "netReturn": 31.6267,
       "winRate": 88.4,
-      "averageNetReturn": 0.0201
+      "averageNetReturn": 0.0202
     },
     {
-      "name": "EURGBP",
-      "count": 1164,
-      "wins": 1093,
-      "netReturn": -2.1025,
-      "winRate": 93.9,
-      "averageNetReturn": -0.0018
+      "name": "7974JP",
+      "count": 1563,
+      "wins": 1367,
+      "netReturn": -200.3161,
+      "winRate": 87.5,
+      "averageNetReturn": -0.1282
+    },
+    {
+      "name": "SPY",
+      "count": 1562,
+      "wins": 1449,
+      "netReturn": -29.2145,
+      "winRate": 92.8,
+      "averageNetReturn": -0.0187
+    },
+    {
+      "name": "DXJ",
+      "count": 1562,
+      "wins": 1449,
+      "netReturn": -95.2947,
+      "winRate": 92.8,
+      "averageNetReturn": -0.061
+    },
+    {
+      "name": "8316JP",
+      "count": 1562,
+      "wins": 1379,
+      "netReturn": 3.8274,
+      "winRate": 88.3,
+      "averageNetReturn": 0.0025
+    },
+    {
+      "name": "8306JP",
+      "count": 1561,
+      "wins": 1336,
+      "netReturn": -116.5673,
+      "winRate": 85.6,
+      "averageNetReturn": -0.0747
+    },
+    {
+      "name": "1321JP",
+      "count": 1560,
+      "wins": 1398,
+      "netReturn": -157.5711,
+      "winRate": 89.6,
+      "averageNetReturn": -0.101
     },
     {
       "name": "CVX",
-      "count": 1164,
-      "wins": 990,
+      "count": 1560,
+      "wins": 1386,
       "netReturn": -212.6321,
-      "winRate": 85.1,
-      "averageNetReturn": -0.1827
+      "winRate": 88.8,
+      "averageNetReturn": -0.1363
     },
     {
-      "name": "EURAUD",
-      "count": 1161,
-      "wins": 1017,
-      "netReturn": -47.3317,
-      "winRate": 87.6,
-      "averageNetReturn": -0.0408
+      "name": "6920JP",
+      "count": 1559,
+      "wins": 1418,
+      "netReturn": -356.815,
+      "winRate": 91,
+      "averageNetReturn": -0.2289
+    },
+    {
+      "name": "AMZN",
+      "count": 1559,
+      "wins": 1415,
+      "netReturn": -81.4784,
+      "winRate": 90.8,
+      "averageNetReturn": -0.0523
+    },
+    {
+      "name": "NEM",
+      "count": 1559,
+      "wins": 1379,
+      "netReturn": -307.091,
+      "winRate": 88.5,
+      "averageNetReturn": -0.197
     },
     {
       "name": "XOM",
-      "count": 1161,
-      "wins": 959,
+      "count": 1559,
+      "wins": 1357,
       "netReturn": -285.4261,
-      "winRate": 82.6,
-      "averageNetReturn": -0.2458
+      "winRate": 87,
+      "averageNetReturn": -0.1831
+    },
+    {
+      "name": "VTI",
+      "count": 1558,
+      "wins": 1455,
+      "netReturn": -16.2117,
+      "winRate": 93.4,
+      "averageNetReturn": -0.0104
+    },
+    {
+      "name": "WPM",
+      "count": 1558,
+      "wins": 1380,
+      "netReturn": -51.635,
+      "winRate": 88.6,
+      "averageNetReturn": -0.0331
+    },
+    {
+      "name": "9983JP",
+      "count": 1558,
+      "wins": 1338,
+      "netReturn": -317.9134,
+      "winRate": 85.9,
+      "averageNetReturn": -0.2041
+    },
+    {
+      "name": "6857JP",
+      "count": 1557,
+      "wins": 1436,
+      "netReturn": 21.1635,
+      "winRate": 92.2,
+      "averageNetReturn": 0.0136
+    },
+    {
+      "name": "4063JP",
+      "count": 1557,
+      "wins": 1404,
+      "netReturn": -152.3189,
+      "winRate": 90.2,
+      "averageNetReturn": -0.0978
+    },
+    {
+      "name": "MSFT",
+      "count": 1557,
+      "wins": 1394,
+      "netReturn": 42.5093,
+      "winRate": 89.5,
+      "averageNetReturn": 0.0273
+    },
+    {
+      "name": "7267JP",
+      "count": 1557,
+      "wins": 1391,
+      "netReturn": -24.8245,
+      "winRate": 89.3,
+      "averageNetReturn": -0.0159
+    },
+    {
+      "name": "8058JP",
+      "count": 1556,
+      "wins": 1404,
+      "netReturn": -64.3076,
+      "winRate": 90.2,
+      "averageNetReturn": -0.0413
+    },
+    {
+      "name": "6861JP",
+      "count": 1556,
+      "wins": 1367,
+      "netReturn": -145.8098,
+      "winRate": 87.9,
+      "averageNetReturn": -0.0937
+    },
+    {
+      "name": "6098JP",
+      "count": 1556,
+      "wins": 1307,
+      "netReturn": 220.7043,
+      "winRate": 84,
+      "averageNetReturn": 0.1418
+    },
+    {
+      "name": "HYG",
+      "count": 1555,
+      "wins": 1439,
+      "netReturn": 17.9856,
+      "winRate": 92.5,
+      "averageNetReturn": 0.0116
+    },
+    {
+      "name": "AVGO",
+      "count": 1553,
+      "wins": 1409,
+      "netReturn": -39.2058,
+      "winRate": 90.7,
+      "averageNetReturn": -0.0252
+    },
+    {
+      "name": "TSLA",
+      "count": 1553,
+      "wins": 1389,
+      "netReturn": -175.1266,
+      "winRate": 89.4,
+      "averageNetReturn": -0.1128
+    },
+    {
+      "name": "VIXY",
+      "count": 1552,
+      "wins": 1406,
+      "netReturn": 366.9726,
+      "winRate": 90.6,
+      "averageNetReturn": 0.2365
+    },
+    {
+      "name": "GDX",
+      "count": 1552,
+      "wins": 1373,
+      "netReturn": -218.4231,
+      "winRate": 88.5,
+      "averageNetReturn": -0.1407
+    },
+    {
+      "name": "8035JP",
+      "count": 1552,
+      "wins": 1343,
+      "netReturn": -319.1703,
+      "winRate": 86.5,
+      "averageNetReturn": -0.2057
+    },
+    {
+      "name": "TSM",
+      "count": 1551,
+      "wins": 1434,
+      "netReturn": 26.7942,
+      "winRate": 92.5,
+      "averageNetReturn": 0.0173
+    },
+    {
+      "name": "JPM",
+      "count": 1550,
+      "wins": 1418,
+      "netReturn": 0.6515,
+      "winRate": 91.5,
+      "averageNetReturn": 0.0004
+    },
+    {
+      "name": "AEM",
+      "count": 1550,
+      "wins": 1360,
+      "netReturn": -169.8834,
+      "winRate": 87.7,
+      "averageNetReturn": -0.1096
+    },
+    {
+      "name": "ASML",
+      "count": 1549,
+      "wins": 1381,
+      "netReturn": -98.0383,
+      "winRate": 89.2,
+      "averageNetReturn": -0.0633
+    },
+    {
+      "name": "UNH",
+      "count": 1546,
+      "wins": 1401,
+      "netReturn": 15.2373,
+      "winRate": 90.6,
+      "averageNetReturn": 0.0099
+    },
+    {
+      "name": "6758JP",
+      "count": 1546,
+      "wins": 1328,
+      "netReturn": -418.3449,
+      "winRate": 85.9,
+      "averageNetReturn": -0.2706
+    },
+    {
+      "name": "BAC",
+      "count": 1545,
+      "wins": 1421,
+      "netReturn": -1.4571,
+      "winRate": 92,
+      "averageNetReturn": -0.0009
+    },
+    {
+      "name": "GOLD",
+      "count": 1545,
+      "wins": 1390,
+      "netReturn": -196.9977,
+      "winRate": 90,
+      "averageNetReturn": -0.1275
+    },
+    {
+      "name": "AAPL",
+      "count": 1545,
+      "wins": 1368,
+      "netReturn": -47.8749,
+      "winRate": 88.5,
+      "averageNetReturn": -0.031
+    },
+    {
+      "name": "AMD",
+      "count": 1545,
+      "wins": 1330,
+      "netReturn": -384.1289,
+      "winRate": 86.1,
+      "averageNetReturn": -0.2486
+    },
+    {
+      "name": "AUDUSD",
+      "count": 1544,
+      "wins": 1390,
+      "netReturn": -66.6929,
+      "winRate": 90,
+      "averageNetReturn": -0.0432
+    },
+    {
+      "name": "QQQ",
+      "count": 1542,
+      "wins": 1421,
+      "netReturn": -71.5971,
+      "winRate": 92.2,
+      "averageNetReturn": -0.0464
+    },
+    {
+      "name": "XPTUSD",
+      "count": 1542,
+      "wins": 1375,
+      "netReturn": 92.4689,
+      "winRate": 89.2,
+      "averageNetReturn": 0.06
+    },
+    {
+      "name": "XAUUSD",
+      "count": 1541,
+      "wins": 1394,
+      "netReturn": -55.0923,
+      "winRate": 90.5,
+      "averageNetReturn": -0.0358
+    },
+    {
+      "name": "USDJPY",
+      "count": 1540,
+      "wins": 1391,
+      "netReturn": -21.4748,
+      "winRate": 90.3,
+      "averageNetReturn": -0.0139
+    },
+    {
+      "name": "6146JP",
+      "count": 1540,
+      "wins": 1390,
+      "netReturn": -395.101,
+      "winRate": 90.3,
+      "averageNetReturn": -0.2566
+    },
+    {
+      "name": "GBPUSD",
+      "count": 1539,
+      "wins": 1440,
+      "netReturn": -17.8053,
+      "winRate": 93.6,
+      "averageNetReturn": -0.0116
+    },
+    {
+      "name": "GOOGL",
+      "count": 1539,
+      "wins": 1419,
+      "netReturn": -5.0252,
+      "winRate": 92.2,
+      "averageNetReturn": -0.0033
+    },
+    {
+      "name": "XPDUSD",
+      "count": 1539,
+      "wins": 1383,
+      "netReturn": 96.9549,
+      "winRate": 89.9,
+      "averageNetReturn": 0.063
+    },
+    {
+      "name": "GBPCAD",
+      "count": 1537,
+      "wins": 1437,
+      "netReturn": -5.9358,
+      "winRate": 93.5,
+      "averageNetReturn": -0.0039
+    },
+    {
+      "name": "EURCHF",
+      "count": 1537,
+      "wins": 1426,
+      "netReturn": -3.2505,
+      "winRate": 92.8,
+      "averageNetReturn": -0.0021
+    },
+    {
+      "name": "CHFJPY",
+      "count": 1537,
+      "wins": 1426,
+      "netReturn": 37.5817,
+      "winRate": 92.8,
+      "averageNetReturn": 0.0245
+    },
+    {
+      "name": "GBPCHF",
+      "count": 1537,
+      "wins": 1419,
+      "netReturn": -25.2395,
+      "winRate": 92.3,
+      "averageNetReturn": -0.0164
+    },
+    {
+      "name": "CADJPY",
+      "count": 1537,
+      "wins": 1419,
+      "netReturn": -16.8931,
+      "winRate": 92.3,
+      "averageNetReturn": -0.011
+    },
+    {
+      "name": "AUDJPY",
+      "count": 1537,
+      "wins": 1415,
+      "netReturn": 29.9584,
+      "winRate": 92.1,
+      "averageNetReturn": 0.0195
+    },
+    {
+      "name": "GBPJPY",
+      "count": 1537,
+      "wins": 1406,
+      "netReturn": 3.9477,
+      "winRate": 91.5,
+      "averageNetReturn": 0.0026
+    },
+    {
+      "name": "EURAUD",
+      "count": 1537,
+      "wins": 1393,
+      "netReturn": -47.3317,
+      "winRate": 90.6,
+      "averageNetReturn": -0.0308
+    },
+    {
+      "name": "AUDCHF",
+      "count": 1537,
+      "wins": 1380,
+      "netReturn": 9.6654,
+      "winRate": 89.8,
+      "averageNetReturn": 0.0063
+    },
+    {
+      "name": "AUDCAD",
+      "count": 1537,
+      "wins": 1373,
+      "netReturn": -22.2638,
+      "winRate": 89.3,
+      "averageNetReturn": -0.0145
+    },
+    {
+      "name": "GDXJ",
+      "count": 1537,
+      "wins": 1347,
+      "netReturn": -341.7296,
+      "winRate": 87.6,
+      "averageNetReturn": -0.2223
+    },
+    {
+      "name": "SOXX",
+      "count": 1536,
+      "wins": 1411,
+      "netReturn": -312.2055,
+      "winRate": 91.9,
+      "averageNetReturn": -0.2033
+    },
+    {
+      "name": "GBPAUD",
+      "count": 1536,
+      "wins": 1402,
+      "netReturn": -27.3914,
+      "winRate": 91.3,
+      "averageNetReturn": -0.0178
+    },
+    {
+      "name": "USDCAD",
+      "count": 1535,
+      "wins": 1471,
+      "netReturn": -14.912,
+      "winRate": 95.8,
+      "averageNetReturn": -0.0097
+    },
+    {
+      "name": "EURCAD",
+      "count": 1535,
+      "wins": 1409,
+      "netReturn": -2.1983,
+      "winRate": 91.8,
+      "averageNetReturn": -0.0014
+    },
+    {
+      "name": "CADCHF",
+      "count": 1535,
+      "wins": 1409,
+      "netReturn": 0.9159,
+      "winRate": 91.8,
+      "averageNetReturn": 0.0006
+    },
+    {
+      "name": "XAGUSD",
+      "count": 1534,
+      "wins": 1446,
+      "netReturn": 83.5735,
+      "winRate": 94.3,
+      "averageNetReturn": 0.0545
+    },
+    {
+      "name": "ORCL",
+      "count": 1534,
+      "wins": 1321,
+      "netReturn": -326.1373,
+      "winRate": 86.1,
+      "averageNetReturn": -0.2126
+    },
+    {
+      "name": "EURUSD",
+      "count": 1533,
+      "wins": 1436,
+      "netReturn": -28.2269,
+      "winRate": 93.7,
+      "averageNetReturn": -0.0184
+    },
+    {
+      "name": "LLY",
+      "count": 1533,
+      "wins": 1352,
+      "netReturn": -335.7427,
+      "winRate": 88.2,
+      "averageNetReturn": -0.219
+    },
+    {
+      "name": "EURGBP",
+      "count": 1532,
+      "wins": 1461,
+      "netReturn": -2.1025,
+      "winRate": 95.4,
+      "averageNetReturn": -0.0014
+    },
+    {
+      "name": "COST",
+      "count": 1532,
+      "wins": 1449,
+      "netReturn": -10.4229,
+      "winRate": 94.6,
+      "averageNetReturn": -0.0068
+    },
+    {
+      "name": "7011JP",
+      "count": 1532,
+      "wins": 1396,
+      "netReturn": 33.8971,
+      "winRate": 91.1,
+      "averageNetReturn": 0.0221
+    },
+    {
+      "name": "9984JP",
+      "count": 1532,
+      "wins": 1394,
+      "netReturn": -273.4632,
+      "winRate": 91,
+      "averageNetReturn": -0.1785
+    },
+    {
+      "name": "NVDA",
+      "count": 1531,
+      "wins": 1354,
+      "netReturn": -213.3476,
+      "winRate": 88.4,
+      "averageNetReturn": -0.1394
+    },
+    {
+      "name": "EURJPY",
+      "count": 1529,
+      "wins": 1404,
+      "netReturn": 26.6702,
+      "winRate": 91.8,
+      "averageNetReturn": 0.0174
+    },
+    {
+      "name": "SMH",
+      "count": 1529,
+      "wins": 1377,
+      "netReturn": -292.9471,
+      "winRate": 90.1,
+      "averageNetReturn": -0.1916
+    },
+    {
+      "name": "USDCHF",
+      "count": 1527,
+      "wins": 1431,
+      "netReturn": -15.7294,
+      "winRate": 93.7,
+      "averageNetReturn": -0.0103
+    },
+    {
+      "name": "PPLT",
+      "count": 1524,
+      "wins": 1361,
+      "netReturn": 63.5357,
+      "winRate": 89.3,
+      "averageNetReturn": 0.0417
+    },
+    {
+      "name": "SLV",
+      "count": 1522,
+      "wins": 1387,
+      "netReturn": 23.4745,
+      "winRate": 91.1,
+      "averageNetReturn": 0.0154
+    },
+    {
+      "name": "GLD",
+      "count": 1522,
+      "wins": 1371,
+      "netReturn": 158.1798,
+      "winRate": 90.1,
+      "averageNetReturn": 0.1039
     },
     {
       "name": "PALL",
-      "count": 1147,
-      "wins": 1011,
+      "count": 1520,
+      "wins": 1384,
       "netReturn": 77.4863,
-      "winRate": 88.1,
-      "averageNetReturn": 0.0676
+      "winRate": 91.1,
+      "averageNetReturn": 0.051
+    },
+    {
+      "name": "PAAS",
+      "count": 1517,
+      "wins": 1363,
+      "netReturn": -3.0759,
+      "winRate": 89.8,
+      "averageNetReturn": -0.002
     }
   ],
   "profitLeaders": {
     "symbols": [
       {
         "name": "VIXY",
-        "count": 1182,
-        "winRate": 87.6,
-        "averageNetReturn": 0.3105,
+        "count": 1552,
+        "winRate": 90.6,
+        "averageNetReturn": 0.2365,
         "netReturn": 366.9726
       },
       {
         "name": "6098JP",
-        "count": 1166,
-        "winRate": 78.6,
-        "averageNetReturn": 0.1893,
+        "count": 1556,
+        "winRate": 84,
+        "averageNetReturn": 0.1418,
         "netReturn": 220.7043
       },
       {
         "name": "GLD",
-        "count": 1203,
-        "winRate": 87.4,
-        "averageNetReturn": 0.1315,
+        "count": 1522,
+        "winRate": 90.1,
+        "averageNetReturn": 0.1039,
         "netReturn": 158.1798
       },
       {
         "name": "XPDUSD",
-        "count": 1169,
-        "winRate": 86.7,
-        "averageNetReturn": 0.0829,
+        "count": 1539,
+        "winRate": 89.9,
+        "averageNetReturn": 0.063,
         "netReturn": 96.9549
       },
       {
         "name": "XPTUSD",
-        "count": 1196,
-        "winRate": 86,
-        "averageNetReturn": 0.0773,
+        "count": 1542,
+        "winRate": 89.2,
+        "averageNetReturn": 0.06,
         "netReturn": 92.4689
       },
       {
         "name": "XAGUSD",
-        "count": 1187,
-        "winRate": 92.6,
-        "averageNetReturn": 0.0704,
+        "count": 1534,
+        "winRate": 94.3,
+        "averageNetReturn": 0.0545,
         "netReturn": 83.5735
       },
       {
         "name": "PALL",
-        "count": 1147,
-        "winRate": 88.1,
-        "averageNetReturn": 0.0676,
+        "count": 1520,
+        "winRate": 91.1,
+        "averageNetReturn": 0.051,
         "netReturn": 77.4863
       },
       {
         "name": "PPLT",
-        "count": 1192,
-        "winRate": 86.3,
-        "averageNetReturn": 0.0533,
+        "count": 1524,
+        "winRate": 89.3,
+        "averageNetReturn": 0.0417,
         "netReturn": 63.5357
       }
     ],
@@ -954,29 +959,29 @@
   "calibration": [
     {
       "name": "0-59",
-      "count": 63666,
-      "wins": 60547,
-      "winRate": 95.1,
+      "count": 87976,
+      "wins": 84857,
+      "winRate": 96.5,
       "netReturn": -3345.9684,
-      "averageNetReturn": -0.0526,
+      "averageNetReturn": -0.038,
       "status": "勝率高いが損益注意"
     },
     {
       "name": "60-69",
-      "count": 25146,
-      "wins": 22069,
-      "winRate": 87.8,
+      "count": 33183,
+      "wins": 30106,
+      "winRate": 90.7,
       "netReturn": -538.9422,
-      "averageNetReturn": -0.0214,
+      "averageNetReturn": -0.0162,
       "status": "勝率高いが損益注意"
     },
     {
       "name": "70-79",
-      "count": 7011,
-      "wins": 5025,
-      "winRate": 71.7,
+      "count": 7091,
+      "wins": 5105,
+      "winRate": 72,
       "netReturn": -631.9742,
-      "averageNetReturn": -0.0901,
+      "averageNetReturn": -0.0891,
       "status": "勝率高いが損益注意"
     },
     {
@@ -1000,7 +1005,7 @@
   ],
   "confidenceHealth": {
     "status": "要修正",
-    "summary": "信頼度90以上は3243件で勝率45.7%、平均損益-0.3175%です。信頼度0-59の95.1%より弱いため、強い候補の表示を抑えます。",
+    "summary": "信頼度90以上は3243件で勝率45.7%、平均損益-0.3175%です。信頼度0-59の96.5%より弱いため、強い候補の表示を抑えます。",
     "highConfidence": {
       "name": "90-100",
       "count": 3243,
@@ -1012,11 +1017,11 @@
     },
     "lowConfidence": {
       "name": "0-59",
-      "count": 63666,
-      "wins": 60547,
-      "winRate": 95.1,
+      "count": 87976,
+      "wins": 84857,
+      "winRate": 96.5,
       "netReturn": -3345.9684,
-      "averageNetReturn": -0.0526,
+      "averageNetReturn": -0.038,
       "status": "勝率高いが損益注意"
     },
     "inverted": true,

@@ -1,6 +1,7 @@
 import { appendFile, mkdir, readFile, readdir, stat, writeFile } from "node:fs/promises";
 import { basename, dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { readLearningRows } from "../src/learningStore.js";
 
 const rootDir = fileURLToPath(new URL("..", import.meta.url));
 const reportsDir = join(rootDir, "reports");
@@ -15,9 +16,8 @@ function argValue(name) {
   return value ? value.slice(prefix.length) : null;
 }
 
-async function readJsonlStats(path, keyName) {
-  const text = await readFile(path, "utf8");
-  const rows = text.trim().split(/\r?\n/).filter(Boolean).map((line) => JSON.parse(line));
+async function readJsonlStats(kind, keyName) {
+  const rows = await readLearningRows(learningDir, kind);
   const unique = new Set(rows.map((row) => row[keyName]).filter(Boolean)).size;
   return { rows: rows.length, unique, duplicates: rows.length - unique };
 }
@@ -73,9 +73,9 @@ const manifest = {
     name: "Market AI daily learning",
     statusAfterImport: "PAUSED"
   },
-  dataPolicy: "既存のsignals.jsonlとoutcomes.jsonlをサイトの正式な累積学習データとして採用し、重複コピーは作成しない。",
-  signals: await readJsonlStats(join(learningDir, "signals.jsonl"), "id"),
-  outcomes: await readJsonlStats(join(learningDir, "outcomes.jsonl"), "id"),
+  dataPolicy: "保存形式に応じて旧形式または日付別の正式な累積学習データを読み込む。",
+  signals: await readJsonlStats("signals", "id"),
+  outcomes: await readJsonlStats("outcomes", "id"),
   reports: importedReports,
   automationMemory
 };
